@@ -1,0 +1,131 @@
+﻿Block 49: Workshop
+Student Guide
+1. Compare and contrast the three AI (Artificial Intelligence) chatbots: ChatGPT, Bing, and Bard in terms of their model, data source, content generation, conversation style, price, language, design goal, powered by, launch date, parameters, training method, response length, and response quality. 
+
+Feature
+	ChatGPT
+	Bing
+	Bard
+	Model
+	GPT-4 by OpenAI GPT 5 by open AI
+	Upgraded GPT-4 by Microsoft
+
+
+	LaMDA by Google
+	Data source
+	Fixed dataset by OpenAI with a cutoff date of 2021
+	Web crawling and ChatGPT’s dataset
+	Web crawling and Google search
+	Content generation
+	Various domains, such as poems, stories, code, essays, songs, celebrity parodies, and more
+	Various domains, plus web, image, and news search results
+	Various domains, plus web, image, and news search results
+	Conversation style
+	Casual and adaptive
+
+
+	Helpful and informative
+	Natural and open-ended
+	Price
+	Free, but limited unless $20 per month for ChatGPT Plus
+	Free, but limited and need to request access
+	Free, but limited and need to request access
+	Language
+	It supports over 80 languages, including major global languages like English, Spanish, French, German, Chinese, Japanese, Arabic, and many others
+	Multiple languages, such as English,  Deutsch, and others
+	Multiple languages, such as English,  Deutsch, and others
+	Design goal
+	Friendly and entertaining
+	Helpful and informative
+	Natural and open-ended
+	Powered by
+	OPEN AI
+	Microsoft
+	Google
+	Launch date
+	2020
+	2021
+	2023
+	Icon
+	Blue smiley face
+	Green magnifying glass
+	Yellow speech bubble
+	Parameters
+	175 billion
+	200 billion
+	N/A
+	Training method
+	Unsupervised pre-training and fine-tuning
+	Unsupervised pre-training and fine-tuning
+	Supervised learning on dialogue data
+	Response length
+	Variable
+	Variable
+	Fixed at 64 tokens
+	Response quality
+	Creative and diverse
+	Relevant and accurate
+	Coherent and consistent
+	
+
+
+
+   2. Write a prompt for planning a three-day trip to Tokyo, Japan, asking for ideas for activities, must-visit places, delicious local food spots, and great shopping destinations in that area. Ask about what you would do each day and what makes those places special. Let us create an exciting and enjoyable itinerary for a memorable three-day trip!
+
+Examine the results using Bing, Bard, and ChatGPT.
+
+
+Prompt
+	I’m planning a three-day trip to Tokyo, Japan and need help creating an exciting and enjoyable itinerary. Can you suggest:
+      * Activities and must-visit places for each day (sightseeing, cultural spots, hidden gems, etc.)
+
+      * Delicious local food spots (street food, ramen shops, sushi, izakayas, dessert cafés, etc.)
+
+      * Great shopping destinations (from luxury to unique local finds)
+
+      * A breakdown of what to do each day and what makes those places special
+
+The goal is to balance cultural experiences, food adventures, and shopping so the trip feels memorable and fun. Please design it day by day with morning, afternoon, and evening highlights!
+
+
+	Chatbot
+	Response
+	ChatGPT 5
+	
+
+	Bing
+	🎌 Three-Day Tokyo Adventure Planning Prompt 🎌
+I'm planning a three-day trip to Tokyo, Japan, and I want to make the most of every moment! Help me create an exciting and enjoyable itinerary that blends culture, cuisine, and shopping. I’m looking for:
+         * 🗺️ Activities: What are some unique or iconic things to do each day?
+         * 🏯 Must-Visit Places: Which neighborhoods, landmarks, or hidden gems should I explore?
+         * 🍣 Delicious Local Food Spots: Where can I find the best sushi, ramen, street food, or traditional Japanese meals?
+         * 🛍️ Great Shopping Destinations: From luxury boutiques to quirky thrift shops, where should I go to shop?
+Please break it down day by day, and tell me what makes each place or experience special. Whether it’s watching the sunrise at Senso-ji Temple, tasting fresh seafood at Tsukiji Market, or getting lost in the neon maze of Shibuya—let’s build a Tokyo itinerary that’s unforgettable!
+
+
+	Bard
+	I am planning a three-day trip to Tokyo, Japan. Please help me create an exciting and memorable itinerary. For each of the three days, could you suggest a clear plan of activities, including must-visit places, delicious local food spots, and great shopping destinations?
+For each suggestion, please explain what makes that place or activity special. I want to know why I should visit it.
+Here are some specific questions to guide the plan:
+         * Day 1: What are some key sights in a central area of Tokyo that I can visit on my first day? What are the best places for lunch and dinner in that area, and what specific dishes should I try? Where is a good place to shop for unique souvenirs?
+         * Day 2: Where should I go to experience a different side of Tokyo, perhaps something more traditional or focused on a specific subculture? What are some local, non-touristy food experiences I could have? Are there any specific markets or shopping streets known for a particular type of product?
+         * Day 3: How can I spend my last day to make it special? What's a great final activity, perhaps a viewpoint or a serene spot? What are the best spots for a final, memorable meal? Where can I do some last-minute shopping for gifts to take home?
+Please provide a detailed, day-by-day itinerary that balances sightseeing, food, and shopping, with explanations for why each suggestion is a great choice."
+
+
+	
+
+  
+  
+  
+
+
+
+BING RESPONSE 
+  
+  
+  
+
+
+
+BARD RESPONSE
